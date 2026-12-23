@@ -1,0 +1,6 @@
+liste=[]
+
+for i in range(5):
+  aday=input("İsimleri giriniz: ")
+  liste.append(aday)
+print(liste)
